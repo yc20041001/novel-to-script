@@ -287,7 +287,6 @@ function App() {
       <AppHeader
         chapterCount={chapters.length}
         validation={validation}
-        apiBaseUrl={API_BASE_URL}
         user={user}
         currentView={currentView}
         onViewChange={setCurrentView}
